@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeria realizacji | Konrad Majka, wykończenia wnętrz Rzeszów</title>
+<meta name="description" content="Zdjęcia realizacji: gładzie, malowanie, ściany dekoracyjne, podłogi i montaż drzwi. Usługi Wykończeniowe Konrad Majka, Rzeszów.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.js"></script>
+<link rel="stylesheet" href="styles.css">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          paper: '#ffffff',
+          alt: '#f6f5f1',
+          ink: '#121212',
+          'ink-raised': '#1d1c1a',
+          'ink-soft': '#57544d',
+          line: '#e7e4dd',
+          gold: '#a4802f',
+          'gold-dark': '#82631f',
+          'gold-light': '#d3b46c',
+        },
+        fontFamily: {
+          sans: ['"Figtree"', 'sans-serif'],
+          display: ['"Archivo"', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+</head>
+<body class="bg-paper text-ink">
+
+<!-- ============ HEADER ============ -->
+<header id="site-header" class="site-header fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 h-16 md:h-20 flex items-center justify-between gap-4">
+    <a href="index.html" class="brand-name focus-ring rounded-sm text-[1.05rem] sm:text-xl shrink-0" aria-label="Usługi Wykończeniowe Konrad Majka, strona główna">
+      Konrad Majka<small>Usługi Wykończeniowe</small>
+    </a>
+    <nav class="hidden md:flex items-center gap-8" aria-label="Główna nawigacja">
+      <a href="uslugi.html" class="nav-link focus-ring">Usługi</a>
+      <a href="galeria.html" class="nav-link focus-ring" aria-current="page">Galeria</a>
+      <a href="index.html#opinie" class="nav-link focus-ring">Opinie</a>
+      <a href="index.html#kontakt" class="nav-link focus-ring">Kontakt</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="tel:690079975" class="btn btn-gold px-4 sm:px-5 py-2.5 text-sm">
+        <i data-lucide="phone" class="w-4 h-4"></i>
+        <span class="hidden sm:inline">690 079 975</span><span class="sm:hidden">Zadzwoń</span>
+      </a>
+      <button id="menu-toggle" class="md:hidden btn btn-outline w-11 h-11 !p-0" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-menu" class="mobile-menu md:hidden absolute left-0 right-0 top-full bg-paper border-b border-line px-5 py-4" aria-label="Menu mobilne">
+    <ul class="flex flex-col text-lg font-semibold">
+      <li><a href="uslugi.html" class="block py-3 border-b border-line">Usługi</a></li>
+      <li><a href="galeria.html" class="block py-3 border-b border-line text-gold-dark">Galeria</a></li>
+      <li><a href="index.html#opinie" class="block py-3 border-b border-line">Opinie</a></li>
+      <li><a href="index.html#kontakt" class="block py-3">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section class="relative overflow-hidden pt-28 md:pt-36 pb-20 md:pb-28 px-5 md:px-8">
+  <div class="grain"></div>
+  <div class="relative max-w-7xl mx-auto">
+    <a href="index.html" class="text-link text-sm"><i data-lucide="arrow-left" class="w-4 h-4"></i> Strona główna</a>
+    <h1 class="heading-xl mt-6 max-w-4xl">Galeria <span class="mark-gold">realizacji</span></h1>
+    <p class="lead mt-7 max-w-2xl">Zdjęcia prosto z&nbsp;budów, także w&nbsp;trakcie pracy: surowe sufity przed gładzią, zabezpieczone podłogi i&nbsp;efekt po malowaniu. Kliknij zdjęcie, żeby je powiększyć.</p>
+    <div class="mt-9 flex flex-wrap gap-2" role="group" aria-label="Filtruj zdjęcia">
+      <button type="button" class="btn btn-dark px-4 py-2 text-sm gallery-filter" data-filter="wszystkie" aria-pressed="true">Wszystkie <span class="opacity-60">16</span></button>
+      <button type="button" class="btn btn-outline px-4 py-2 text-sm gallery-filter" data-filter="gladzie" aria-pressed="false">Gładzie i sufity <span class="opacity-60">4</span></button>
+      <button type="button" class="btn btn-outline px-4 py-2 text-sm gallery-filter" data-filter="malowanie" aria-pressed="false">Malowanie <span class="opacity-60">5</span></button>
+      <button type="button" class="btn btn-outline px-4 py-2 text-sm gallery-filter" data-filter="dekoracje" aria-pressed="false">Ściany dekoracyjne <span class="opacity-60">4</span></button>
+      <button type="button" class="btn btn-outline px-4 py-2 text-sm gallery-filter" data-filter="podlogi" aria-pressed="false">Podłogi i schody <span class="opacity-60">2</span></button>
+      <button type="button" class="btn btn-outline px-4 py-2 text-sm gallery-filter" data-filter="montaz" aria-pressed="false">Montaż <span class="opacity-60">1</span></button>
+    </div>
+    <div class="gallery mt-10">
+      <button type="button" class="gallery-item" data-cat="dekoracje" data-full="images/11.webp" data-caption="Ściana z paneli 3D w kolorze morskim, od przygotowania do efektu końcowego" aria-label="Powiększ: Ściana z paneli 3D w kolorze morskim, od przygotowania do efektu końcowego"><img src="images/11.webp" alt="Ściana z paneli 3D w kolorze morskim, od przygotowania do efektu końcowego" width="816" height="1020" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="malowanie" data-full="images/16.webp" data-caption="Parter domu po gładziach i malowaniu na biało" aria-label="Powiększ: Parter domu po gładziach i malowaniu na biało"><img src="images/16.webp" alt="Parter domu po gładziach i malowaniu na biało" width="1360" height="545" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="gladzie" data-full="images/12.webp" data-caption="Sufity przed szpachlowaniem i po wykończeniu gładzią" aria-label="Powiększ: Sufity przed szpachlowaniem i po wykończeniu gładzią"><img src="images/12.webp" alt="Sufity przed szpachlowaniem i po wykończeniu gładzią" width="816" height="1020" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="montaz" data-full="images/7.webp" data-caption="Drzwi w dekorze dębu z czarną ościeżnicą" aria-label="Powiększ: Drzwi w dekorze dębu z czarną ościeżnicą"><img src="images/7.webp" alt="Drzwi w dekorze dębu z czarną ościeżnicą" width="470" height="1020" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="malowanie" data-full="images/3.webp" data-caption="Butelkowa zieleń na ścianach i tapeta w liście palmy" aria-label="Powiększ: Butelkowa zieleń na ścianach i tapeta w liście palmy"><img src="images/3.webp" alt="Butelkowa zieleń na ścianach i tapeta w liście palmy" width="459" height="960" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="dekoracje" data-full="images/10.webp" data-caption="Ściana z białej cegły dekoracyjnej wokół okna" aria-label="Powiększ: Ściana z białej cegły dekoracyjnej wokół okna"><img src="images/10.webp" alt="Ściana z białej cegły dekoracyjnej wokół okna" width="1360" height="545" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="gladzie" data-full="images/14.webp" data-caption="Przedpokój z podwieszanym sufitem i oczkami LED" aria-label="Powiększ: Przedpokój z podwieszanym sufitem i oczkami LED"><img src="images/14.webp" alt="Przedpokój z podwieszanym sufitem i oczkami LED" width="459" height="960" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="dekoracje" data-full="images/9.webp" data-caption="Salon z kamieniem dekoracyjnym i podświetlanym sufitem" aria-label="Powiększ: Salon z kamieniem dekoracyjnym i podświetlanym sufitem"><img src="images/9.webp" alt="Salon z kamieniem dekoracyjnym i podświetlanym sufitem" width="816" height="1020" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="malowanie" data-full="images/4.webp" data-caption="Korytarz z żółtymi pasami akcentowymi i płytkami na podłodze" aria-label="Powiększ: Korytarz z żółtymi pasami akcentowymi i płytkami na podłodze"><img src="images/4.webp" alt="Korytarz z żółtymi pasami akcentowymi i płytkami na podłodze" width="459" height="960" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="podlogi" data-full="images/15.webp" data-caption="Panele na podłodze i płytki drewnopodobne nad blatem w kuchni" aria-label="Powiększ: Panele na podłodze i płytki drewnopodobne nad blatem w kuchni"><img src="images/15.webp" alt="Panele na podłodze i płytki drewnopodobne nad blatem w kuchni" width="459" height="960" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="gladzie" data-full="images/5.webp" data-caption="Gładź nakładana agregatem, zabezpieczone drzwi i podłoga" aria-label="Powiększ: Gładź nakładana agregatem, zabezpieczone drzwi i podłoga"><img src="images/5.webp" alt="Gładź nakładana agregatem, zabezpieczone drzwi i podłoga" width="765" height="1020" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="dekoracje" data-full="images/13.webp" data-caption="Ściana pokryta srebrzystym tynkiem dekoracyjnym" aria-label="Powiększ: Ściana pokryta srebrzystym tynkiem dekoracyjnym"><img src="images/13.webp" alt="Ściana pokryta srebrzystym tynkiem dekoracyjnym" width="459" height="960" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="podlogi" data-full="images/1.webp" data-caption="Schody z drewnianymi stopnicami i białymi podstopnicami" aria-label="Powiększ: Schody z drewnianymi stopnicami i białymi podstopnicami"><img src="images/1.webp" alt="Schody z drewnianymi stopnicami i białymi podstopnicami" width="459" height="960" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="gladzie" data-full="images/6.webp" data-caption="Przedpokój po gładziach, gotowy pod malowanie" aria-label="Powiększ: Przedpokój po gładziach, gotowy pod malowanie"><img src="images/6.webp" alt="Przedpokój po gładziach, gotowy pod malowanie" width="765" height="1020" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="malowanie" data-full="images/8.webp" data-caption="Pokój z panelami na podłodze po malowaniu ścian" aria-label="Powiększ: Pokój z panelami na podłodze po malowaniu ścian"><img src="images/8.webp" alt="Pokój z panelami na podłodze po malowaniu ścian" width="459" height="960" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="malowanie" data-full="images/2.webp" data-caption="Dom jednorodzinny po gładziach i malowaniu, widok na schody" aria-label="Powiększ: Dom jednorodzinny po gładziach i malowaniu, widok na schody"><img src="images/2.webp" alt="Dom jednorodzinny po gładziach i malowaniu, widok na schody" width="1360" height="545" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section class="on-dark relative overflow-hidden bg-ink text-white">
+  <div class="grain"></div>
+  <div class="relative max-w-7xl mx-auto px-5 md:px-8 py-14 md:py-16 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+    <div class="max-w-2xl">
+      <h2 class="heading-lg">Chcesz taki efekt u&nbsp;siebie? <span class="mark-gold">Zadzwoń</span></h2>
+      <p class="lead mt-3">Wycena jest bezpłatna. Rzeszów i&nbsp;okolice.</p>
+    </div>
+    <div class="flex flex-wrap gap-3 shrink-0">
+      <a href="tel:690079975" class="btn btn-gold px-6 py-4 text-base"><i data-lucide="phone" class="w-5 h-5"></i> 690 079 975</a>
+      <a href="uslugi.html" class="btn btn-outline px-6 py-4 text-base">Zobacz usługi</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="on-dark bg-ink text-white px-5 md:px-8 pt-14 pb-8">
+  <div class="max-w-7xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-8">
+      <div>
+        <p class="brand-name text-xl">Konrad Majka<small>Usługi Wykończeniowe</small></p>
+        <p class="mt-3 text-[#b9b5ab] max-w-sm">Gładzie, malowanie, płytki, podłogi i&nbsp;montaż. Rzeszów i&nbsp;okolice.</p>
+      </div>
+      <nav class="flex flex-wrap gap-x-8 gap-y-3" aria-label="Stopka">
+        <a href="uslugi.html" class="nav-link">Usługi</a>
+        <a href="galeria.html" class="nav-link">Galeria</a>
+        <a href="index.html#opinie" class="nav-link">Opinie</a>
+        <a href="index.html#kontakt" class="nav-link">Kontakt</a>
+      </nav>
+      <a href="tel:690079975" class="btn btn-gold px-5 py-3 self-start"><i data-lucide="phone" class="w-4 h-4"></i> 690 079 975</a>
+    </div>
+    <p class="mt-12 pt-6 border-t border-white/10 text-sm text-[#9e9a90]">© 2026 Usługi Wykończeniowe Konrad Majka</p>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia">
+  <button type="button" id="lb-close" class="lb-btn top-4 right-4" aria-label="Zamknij"><i data-lucide="x" class="w-5 h-5"></i></button>
+  <button type="button" id="lb-prev" class="lb-btn left-3 md:left-6 top-[calc(50%-1.5rem)]" aria-label="Poprzednie zdjęcie"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+  <figure>
+    <img id="lb-img" src="" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <button type="button" id="lb-next" class="lb-btn right-3 md:right-6 top-[calc(50%-1.5rem)]" aria-label="Następne zdjęcie"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Usługi | Konrad Majka, wykończenia wnętrz Rzeszów</title>
+<meta name="description" content="Gładzie i szpachlowanie, malowanie wnętrz i elewacji, ściany dekoracyjne, płytki i posadzki, montaż drzwi, mebli i telewizorów. Rzeszów i okolice, tel. 690 079 975.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.js"></script>
+<link rel="stylesheet" href="styles.css">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          paper: '#ffffff',
+          alt: '#f6f5f1',
+          ink: '#121212',
+          'ink-raised': '#1d1c1a',
+          'ink-soft': '#57544d',
+          line: '#e7e4dd',
+          gold: '#a4802f',
+          'gold-dark': '#82631f',
+          'gold-light': '#d3b46c',
+        },
+        fontFamily: {
+          sans: ['"Figtree"', 'sans-serif'],
+          display: ['"Archivo"', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+</head>
+<body class="bg-paper text-ink">
+
+<!-- ============ HEADER ============ -->
+<header id="site-header" class="site-header fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 h-16 md:h-20 flex items-center justify-between gap-4">
+    <a href="index.html" class="brand-name focus-ring rounded-sm text-[1.05rem] sm:text-xl shrink-0" aria-label="Usługi Wykończeniowe Konrad Majka, strona główna">
+      Konrad Majka<small>Usługi Wykończeniowe</small>
+    </a>
+    <nav class="hidden md:flex items-center gap-8" aria-label="Główna nawigacja">
+      <a href="uslugi.html" class="nav-link focus-ring" aria-current="page">Usługi</a>
+      <a href="galeria.html" class="nav-link focus-ring">Galeria</a>
+      <a href="index.html#opinie" class="nav-link focus-ring">Opinie</a>
+      <a href="index.html#kontakt" class="nav-link focus-ring">Kontakt</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="tel:690079975" class="btn btn-gold px-4 sm:px-5 py-2.5 text-sm">
+        <i data-lucide="phone" class="w-4 h-4"></i>
+        <span class="hidden sm:inline">690 079 975</span><span class="sm:hidden">Zadzwoń</span>
+      </a>
+      <button id="menu-toggle" class="md:hidden btn btn-outline w-11 h-11 !p-0" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-menu" class="mobile-menu md:hidden absolute left-0 right-0 top-full bg-paper border-b border-line px-5 py-4" aria-label="Menu mobilne">
+    <ul class="flex flex-col text-lg font-semibold">
+      <li><a href="uslugi.html" class="block py-3 border-b border-line text-gold-dark">Usługi</a></li>
+      <li><a href="galeria.html" class="block py-3 border-b border-line">Galeria</a></li>
+      <li><a href="index.html#opinie" class="block py-3 border-b border-line">Opinie</a></li>
+      <li><a href="index.html#kontakt" class="block py-3">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<!-- ============ INTRO ============ -->
+<section class="relative overflow-hidden pt-28 md:pt-36 pb-12 md:pb-16 px-5 md:px-8">
+  <div class="grain"></div>
+  <div class="relative max-w-7xl mx-auto">
+    <a href="index.html" class="text-link text-sm"><i data-lucide="arrow-left" class="w-4 h-4"></i> Strona główna</a>
+    <h1 class="heading-xl mt-6 max-w-4xl">Usługi wykończeniowe od ściany do <span class="mark-gold">podłogi</span></h1>
+    <p class="lead mt-7 max-w-2xl">Możesz zlecić jedną rzecz, na przykład gładzie w&nbsp;dwóch pokojach, albo całe wykończenie domu. Wycena jest bezpłatna, a&nbsp;przy okazji doradzę materiały i&nbsp;pomogę kupić je w&nbsp;dobrej cenie.</p>
+    <nav class="mt-9 flex flex-wrap gap-2" aria-label="Spis usług">
+      <a href="#gladzie" class="btn btn-outline px-4 py-2 text-sm">Gładzie</a>
+      <a href="#malowanie" class="btn btn-outline px-4 py-2 text-sm">Malowanie wnętrz</a>
+      <a href="#dekoracje" class="btn btn-outline px-4 py-2 text-sm">Ściany dekoracyjne</a>
+      <a href="#plytki" class="btn btn-outline px-4 py-2 text-sm">Płytki i posadzki</a>
+      <a href="#montaz" class="btn btn-outline px-4 py-2 text-sm">Montaż</a>
+      <a href="#odnawianie" class="btn btn-outline px-4 py-2 text-sm">Odnawianie</a>
+      <a href="#stolarka" class="btn btn-outline px-4 py-2 text-sm">Malowanie stolarki</a>
+      <a href="#elewacje" class="btn btn-outline px-4 py-2 text-sm">Malowanie na zewnątrz</a>
+    </nav>
+  </div>
+</section>
+
+<!-- ============ KARTY USŁUG ============ -->
+<section class="pb-20 md:pb-28 px-5 md:px-8">
+  <div class="max-w-7xl mx-auto flex flex-col gap-5 md:gap-6">
+
+    <article id="gladzie" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="svc-media aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-[#e9e7e2]">
+        <img src="images/12.webp" alt="Sufity przed szpachlowaniem i po wykończeniu gładzią" class="w-full h-full object-cover" style="object-position:50% 20%" loading="lazy">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="paint-roller" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Gładzie i&nbsp;szpachlowanie</h2>
+        <p class="mt-4 text-ink-soft text-lg">Od gładzi zależy, jak będzie wyglądać farba. Krzywe ściany i&nbsp;nierówne sufity wyrównuję tak, żeby w&nbsp;bocznym świetle nie było widać fal ani łączeń.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Gładzie na ścianach i&nbsp;sufitach</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Nakładanie gładzi agregatem</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Wyrównanie krzywych ścian</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Szpachlowanie ubytków i&nbsp;pęknięć</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Zabezpieczenie podłóg, okien i&nbsp;drzwi</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Sprzątanie po skończonej pracy</li>
+        </ul>
+        <p class="quote mt-7">„Nowe mieszkanie pozostawione w stanie idealnym po gładzi i malowaniu.” <cite>Eric</cite></p>
+        <a href="galeria.html" class="text-link mt-auto pt-8">Zobacz w&nbsp;galerii <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+    </article>
+
+    <article id="malowanie" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="svc-media aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-[#e9e7e2] lg:order-2">
+        <img src="images/4.webp" alt="Korytarz z żółtymi pasami akcentowymi na białych ścianach" class="w-full h-full object-cover" style="object-position:50% 45%" loading="lazy">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="brush" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Malowanie wnętrz</h2>
+        <p class="mt-4 text-ink-soft text-lg">Maluję domy, mieszkania i&nbsp;lokale. Biel bez smug, równe krawędzie przy suficie i&nbsp;nasycone kolory, które kryją jednolicie na całej ścianie.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Ściany i&nbsp;sufity</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Nowe domy w&nbsp;stanie deweloperskim</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Ciemne i&nbsp;nasycone kolory</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Pasy i&nbsp;ściany akcentowe</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Korytarze i&nbsp;lokale użytkowe</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Pomoc w&nbsp;doborze farb</li>
+        </ul>
+        <p class="quote mt-7">„Jakość wykonania bardzo dobra, także polecam!” <cite>Aleksandra</cite></p>
+        <a href="galeria.html" class="text-link mt-auto pt-8">Zobacz w&nbsp;galerii <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+    </article>
+
+    <article id="dekoracje" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="svc-media aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-[#e9e7e2]">
+        <img src="images/11.webp" alt="Ściana z paneli 3D w kolorze morskim, od przygotowania do efektu końcowego" class="w-full h-full object-cover" style="object-position:50% 30%" loading="lazy">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="brick-wall" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Ściany dekoracyjne</h2>
+        <p class="mt-4 text-ink-soft text-lg">Jedna wykończona ściana potrafi zmienić cały salon albo przedpokój. Najczęściej robię ją za telewizorem, od razu z&nbsp;wyprowadzeniem gniazdek i&nbsp;uchwytem.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Cegła dekoracyjna</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Kamień dekoracyjny</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Panele 3D malowane na kolor</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Tynki dekoracyjne</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Ściana pod telewizor</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Korytarze, ganki i&nbsp;salony</li>
+        </ul>
+        <p class="quote mt-7">„Wykonanie dekoracyjnej ściany z cegły w obu pomieszczeniach zrobione estetycznie i równo.” <cite>Michał</cite></p>
+        <a href="galeria.html" class="text-link mt-auto pt-8">Zobacz w&nbsp;galerii <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+    </article>
+
+    <article id="plytki" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="svc-media aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-[#e9e7e2] lg:order-2">
+        <img src="images/15.webp" alt="Panele na podłodze i płytki drewnopodobne nad blatem w kuchni" class="w-full h-full object-cover" style="object-position:50% 55%" loading="lazy">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="grid-3x3" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Płytki i&nbsp;posadzki</h2>
+        <p class="mt-4 text-ink-soft text-lg">Układam płytki na podłogach i&nbsp;ścianach, kładę posadzki i&nbsp;panele. Stare kafelki skuwam i&nbsp;wymieniam na nowe, łącznie z&nbsp;przygotowaniem podłoża.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Układanie płytek</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Wymiana starych kafelków</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Kładzenie posadzek</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Panele podłogowe i&nbsp;listwy</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Płytki nad blatem w&nbsp;kuchni</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Korytarze i&nbsp;klatki schodowe</li>
+        </ul>
+        <p class="quote mt-7">„Wykonawca dokładny, sumienny, szybka realizacja, warto skorzystać.” <cite>Anna</cite></p>
+        <a href="galeria.html" class="text-link mt-auto pt-8">Zobacz w&nbsp;galerii <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+    </article>
+
+    <article id="montaz" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="svc-media aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-[#e9e7e2]">
+        <img src="images/7.webp" alt="Drzwi w dekorze dębu z czarną ościeżnicą" class="w-full h-full object-cover" style="object-position:50% 40%" loading="lazy">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="drill" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Montaż</h2>
+        <p class="mt-4 text-ink-soft text-lg">Drzwi, które się nie ocierają, telewizor powieszony w&nbsp;poziomie i&nbsp;półki, które trzymają. Montuję też to, co kupisz sam, i&nbsp;dopasowuję do gotowych ścian.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Drzwi wewnętrzne z&nbsp;ościeżnicą</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Montaż mebli</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Telewizory na ścianie</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Lampy i&nbsp;oświetlenie</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Półki i&nbsp;wieszaki</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Listwy przypodłogowe</li>
+        </ul>
+        <p class="quote mt-7">„Szczerze polecam, drzwi zamontowane perfekcyjnie.” <cite>Mateusz</cite></p>
+        <a href="galeria.html" class="text-link mt-auto pt-8">Zobacz w&nbsp;galerii <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+    </article>
+
+    <article id="odnawianie" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="svc-media aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-[#e9e7e2] lg:order-2">
+        <img src="images/8.webp" alt="Odnowiony pokój z panelami na podłodze i świeżo pomalowanymi ścianami" class="w-full h-full object-cover" style="object-position:50% 55%" loading="lazy">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="house" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Odnawianie mieszkań</h2>
+        <p class="mt-4 text-ink-soft text-lg">Remont mieszkania lub domu jednym wykonawcą: ustalamy zakres i&nbsp;termin, a&nbsp;ja prowadzę prace po kolei, od ścian po podłogi i&nbsp;montaż. Bez szukania kilku ekip.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Darmowa wycena na miejscu</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Doradztwo przy wyborze materiałów</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Pomoc w&nbsp;zakupie w&nbsp;dobrej cenie</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Start w&nbsp;umówionym terminie</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Odświeżenie przed sprzedażą lub najmem</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Porządek po każdym dniu pracy</li>
+        </ul>
+        <p class="quote mt-7">„Potrafi doradzić, jest staranny, terminowy.” <cite>Łukasz</cite></p>
+        <a href="galeria.html" class="text-link mt-auto pt-8">Zobacz w&nbsp;galerii <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+    </article>
+
+    <!-- usługi bez zdjęć -->
+    <div class="grid md:grid-cols-2 gap-5 md:gap-6">
+      <article id="stolarka" class="surface p-7 md:p-10 flex flex-col reveal">
+        <span class="icon-chip"><i data-lucide="door-open" class="w-5 h-5"></i></span>
+        <h2 class="heading-md mt-6 !text-2xl">Malowanie okien, drzwi i&nbsp;elementów drewnianych oraz metalowych</h2>
+        <p class="mt-4 text-ink-soft">Odświeżam stolarkę i&nbsp;metal, zamiast od razu je wymieniać: drzwi, ościeżnice, parapety, balustrady, kaloryfery i&nbsp;bramy.</p>
+        <ul class="mt-6 flex flex-col gap-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Szlifowanie i&nbsp;przygotowanie powierzchni</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Drewno: drzwi, okna, schody, boazerie</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Metal: balustrady, grzejniki, ogrodzenia</li>
+        </ul>
+      </article>
+      <article id="elewacje" class="surface p-7 md:p-10 flex flex-col reveal">
+        <span class="icon-chip"><i data-lucide="sun" class="w-5 h-5"></i></span>
+        <h2 class="heading-md mt-6 !text-2xl">Malowanie powierzchni zewnętrznych</h2>
+        <p class="mt-4 text-ink-soft">Malowanie elewacji, cokołów, ogrodzeń i&nbsp;innych powierzchni na zewnątrz farbami odpornymi na deszcz i&nbsp;słońce.</p>
+        <ul class="mt-6 flex flex-col gap-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Elewacje i&nbsp;cokoły</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Ogrodzenia, bramy i&nbsp;furtki</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>Dobór farby do podłoża</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="on-dark relative overflow-hidden bg-ink text-white">
+  <div class="grain"></div>
+  <div class="relative max-w-7xl mx-auto px-5 md:px-8 py-14 md:py-20 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+    <div class="max-w-2xl">
+      <h2 class="heading-lg">Nie widzisz swojej usługi? <span class="mark-gold">Zadzwoń</span></h2>
+      <p class="lead mt-3">Opisz, co trzeba zrobić. Jeśli to w&nbsp;moim zakresie, przyjadę na darmową wycenę. Jeśli nie, powiem od razu.</p>
+    </div>
+    <div class="flex flex-wrap gap-3 shrink-0">
+      <a href="tel:690079975" class="btn btn-gold px-6 py-4 text-base"><i data-lucide="phone" class="w-5 h-5"></i> 690 079 975</a>
+      <a href="sms:690079975" class="btn btn-outline px-6 py-4 text-base"><i data-lucide="message-square" class="w-5 h-5"></i> Wyślij SMS</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="on-dark bg-ink text-white px-5 md:px-8 pt-14 pb-8">
+  <div class="max-w-7xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-8">
+      <div>
+        <p class="brand-name text-xl">Konrad Majka<small>Usługi Wykończeniowe</small></p>
+        <p class="mt-3 text-[#b9b5ab] max-w-sm">Gładzie, malowanie, płytki, podłogi i&nbsp;montaż. Rzeszów i&nbsp;okolice.</p>
+      </div>
+      <nav class="flex flex-wrap gap-x-8 gap-y-3" aria-label="Stopka">
+        <a href="uslugi.html" class="nav-link">Usługi</a>
+        <a href="galeria.html" class="nav-link">Galeria</a>
+        <a href="index.html#opinie" class="nav-link">Opinie</a>
+        <a href="index.html#kontakt" class="nav-link">Kontakt</a>
+      </nav>
+      <a href="tel:690079975" class="btn btn-gold px-5 py-3 self-start"><i data-lucide="phone" class="w-4 h-4"></i> 690 079 975</a>
+    </div>
+    <p class="mt-12 pt-6 border-t border-white/10 text-sm text-[#9e9a90]">© 2026 Usługi Wykończeniowe Konrad Majka</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
